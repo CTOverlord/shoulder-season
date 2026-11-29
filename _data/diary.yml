@@ -1046,3 +1046,27 @@
   display: 2029
   text: The two new hybrid Cook Strait ferries due to arrive
   tag: Policy
+
+- date: 2026-11-30
+  text: Heavy rain warnings for the ranges of Westland and the headwaters of the Otago lakes and rivers; strong wind warning for Canterbury
+  tag: Events
+
+- date: 2026-12-24
+  display: Before Christmas
+  text: Orana Park presents its funding case to Christchurch City, Waimakariri and Selwyn councils
+  tag: Policy
+
+- date: 2027-01-01
+  display: Summer 2026-27
+  text: Auckland's downtown waterfront Ferris wheel opens on the Queens Wharf breastworks, date to be confirmed
+  tag: Events
+
+- date: 2027-02-01
+  display: Early 2027
+  text: Free Starlink wi-fi starts on Air New Zealand domestic jets; international jets from mid-2027
+  tag: Aviation
+
+- date: 2027-05-01
+  display: May 2027
+  text: Wellington's Begonia House reopens to the public
+  tag: Events
