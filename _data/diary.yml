@@ -933,9 +933,8 @@
   text: Air New Zealand's Auckland-Houston goes daily on the 787-9; Auckland-Taipei rises from three to five a week from late September
   tag: Aviation
 
-- date: 2026-12-01
-  display: December 2026
-  text: DOC paid parking starts at eight more sites (Tasman Glacier, Kepler control gates, Kura Tāwhiti/Castle Hill, Blue Pools, Routeburn Divide, Deepwater Basin, Devils Punchbowl, Goat Island); permits and exemptions open online
+- date: 2026-12-15
+  text: DOC paid parking starts at eight more sites (Tasman Glacier, Kepler control gates, Kura Tāwhiti/Castle Hill, Blue Pools, Routeburn Divide, Deepwater Basin, Devils Punchbowl, Goat Island); Blue Pools from January. Permits and exemptions online
   tag: Conservation
 
 - date: 2026-12-31
@@ -1070,3 +1069,8 @@
   display: May 2027
   text: Wellington's Begonia House reopens to the public
   tag: Events
+
+- date: 2027-01-01
+  display: January 2027
+  text: DOC paid parking starts at Blue Pools, Haast Pass
+  tag: Conservation
