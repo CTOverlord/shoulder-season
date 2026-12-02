@@ -755,8 +755,7 @@
   tag: Conservation
 
 - date: 2026-12-15
-  display: Mid-December
-  text: Target settlement of SkyCity's $221 million sale of The Grand Hotel, Auckland, subject to Overseas Investment Office consent
+  text: Settlement of SkyCity's $221 million sale of The Grand Hotel, Auckland, now unconditional
   tag: Results
 
 - date: 2027-07-01
@@ -1083,3 +1082,11 @@
   display: February 2027
   text: Next meeting on Kāwhia Beach vehicle access between the Onepū trust, councils and police
   tag: Policy
+
+- date: 2026-12-10
+  text: High Court hearing on the Kāpiti Aero Club's interim injunction application to keep flying from the closed Kāpiti Coast Airport
+  tag: Aviation
+
+- date: 2027-03-22
+  text: Substantive High Court hearing of the Kāpiti Aero Club's claim over its runway lease at Kāpiti Coast Airport
+  tag: Aviation
