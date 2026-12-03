@@ -63,3 +63,5 @@ Restaurant booking in New Zealand has long run on overseas platforms. A local ch
 - **18 December:** Stats NZ selected price indexes for November (domestic airfares, accommodation, fuel)
 - **20 December:** Possible reopening of the Mauao summit track, subject to weather and agreement from iwi and the Mauao Trust
 - **22 March 2027:** Substantive High Court hearing of the Kāpiti Aero Club's claim
+
+*Corrected 4 December 2026: DOC paid parking at the new sites starts on 14 December, not 15 December, and Blue Pools is included from the start rather than in January, per DOC's paid parking page.*

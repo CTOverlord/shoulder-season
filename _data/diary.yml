@@ -932,8 +932,8 @@
   text: Air New Zealand's Auckland-Houston goes daily on the 787-9; Auckland-Taipei rises from three to five a week from late September
   tag: Aviation
 
-- date: 2026-12-15
-  text: DOC paid parking starts at eight more sites (Tasman Glacier, Kepler control gates, Kura Tāwhiti/Castle Hill, Blue Pools, Routeburn Divide, Deepwater Basin, Devils Punchbowl, Goat Island); Blue Pools from January. Permits and exemptions online
+- date: 2026-12-14
+  text: DOC paid parking starts at seven more sites (Kura Tāwhiti/Castle Hill, Devils Punchbowl, Tasman Glacier, Kepler control gates, Routeburn Divide, Blue Pools, Goat Island); Deepwater Basin prices to be announced. Permits and exemptions online
   tag: Conservation
 
 - date: 2026-12-31
@@ -1027,7 +1027,26 @@
   tag: Policy
 
 - date: 2026-12-20
-  text: Possible reopening of the Mauao summit track, weather and iwi and Mauao trust agreement permitting
+  text: Physical repair work on Mauao due to finish; tracks stay closed until after the 22 January landslide anniversary
+  tag: Events
+
+- date: 2027-01-21
+  text: Deadline for Tauranga City Council's Mauao access and safety plans
+  tag: Policy
+
+- date: 2027-01-23
+  display: Late January 2027
+  text: Target for reopening the Mauao tracks, soon after the 22 January anniversary of the landslide, agreed in principle with the Mauao Trust
+  tag: Events
+
+- date: 2027-03-01
+  display: March-October 2027
+  text: Air New Zealand's Tasman schedule grows about 9 percent to 2.22 million seats; Auckland-Sydney up 12%, Sydney-Queenstown up about 12%, fourth weekly Christchurch-Gold Coast in school holidays
+  tag: Aviation
+
+- date: 2027-06-06
+  display: 6, 8 and 9 June 2027
+  text: Macklemore plays Christchurch (Wolfbrook Arena), Wellington (TSB Arena) and Auckland (Spark Arena)
   tag: Events
 
 - date: 2027-02-01
@@ -1069,10 +1088,6 @@
   text: Wellington's Begonia House reopens to the public
   tag: Events
 
-- date: 2027-01-01
-  display: January 2027
-  text: DOC paid parking starts at Blue Pools, Haast Pass
-  tag: Conservation
 
 - date: 2026-11-30
   text: Rākau Rangatira boardwalk opens in Waipoua Forest, Northland (daily, 9am-4pm)
