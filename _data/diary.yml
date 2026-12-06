@@ -1105,3 +1105,37 @@
 - date: 2027-03-22
   text: Substantive High Court hearing of the Kāpiti Aero Club's claim over its runway lease at Kāpiti Coast Airport
   tag: Aviation
+
+- date: 2026-12-09
+  display: 9-11 December
+  text: Pre-sales for Michael McIntyre's March 2028 arena tour (Auckland, Wellington, Hamilton, Christchurch); general sale from 2pm on 11 December
+  tag: Events
+
+- date: 2027-03-25
+  text: Paul Simon's last New Zealand tour opens at Spark Arena, Auckland
+  tag: Events
+
+- date: 2027-03-27
+  text: Paul Simon plays Waipara Winehouse, North Canterbury, his last New Zealand show
+  tag: Events
+
+- date: 2027-07-10
+  text: All Blacks v South Africa, Eden Park, Auckland
+  tag: Events
+
+- date: 2027-07-17
+  text: All Blacks v South Africa, One New Zealand Stadium, Christchurch
+  tag: Events
+
+- date: 2027-08-07
+  text: All Blacks v Australia, Bledisloe Cup, Eden Park, Auckland
+  tag: Events
+
+- date: 2027-09-17
+  text: All Blacks v Scotland, Forsyth Barr Stadium, Dunedin
+  tag: Events
+
+- date: 2028-03-07
+  display: 7-11 March 2028
+  text: Michael McIntyre's Maconteur tour plays Auckland (7), Wellington (8), Hamilton (9) and Christchurch (11)
+  tag: Events
