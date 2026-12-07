@@ -590,7 +590,7 @@
   tag: Policy
 
 - date: 2026-12-09
-  text: The Reserve Bank's Monetary Policy Statement and OCR decision, with a full new forecast track
+  text: The Reserve Bank's Monetary Policy Statement and OCR decision at 2pm, with a full new forecast track; all five major banks expect a rise to 3 percent
   tag: Policy
 
 - date: 2027-01-01
@@ -1139,3 +1139,16 @@
   display: 7-11 March 2028
   text: Michael McIntyre's Maconteur tour plays Auckland (7), Wellington (8), Hamilton (9) and Christchurch (11)
   tag: Events
+
+- date: 2026-12-23
+  text: Air New Zealand's busiest day of the summer, about 52,000 passengers across its network
+  tag: Aviation
+
+- date: 2027-01-02
+  display: 2 and 7 January 2027
+  text: Air New Zealand's busiest international days of the summer, about 21,000 passengers each
+  tag: Aviation
+
+- date: 2027-02-10
+  text: The Reserve Bank's next OCR decision after the December Monetary Policy Statement
+  tag: Policy
