@@ -582,7 +582,7 @@
 
 - date: 2027-01-09
   display: 9-10 January 2027
-  text: Race of Champions, the event's first New Zealand edition, on a temporary track inside Hnry Stadium, Wellington
+  text: Race of Champions, the event's first New Zealand edition, on a temporary track inside Hnry Stadium, Wellington; Liam Lawson confirmed alongside Vettel, Bottas and Hartley
   tag: Events
 
 - date: 2026-10-28
@@ -1151,4 +1151,12 @@
 
 - date: 2027-02-10
   text: The Reserve Bank's next OCR decision after the December Monetary Policy Statement
+  tag: Policy
+
+- date: 2026-12-11
+  text: Christchurch Airport's busiest day of the festive season, more than 25,000 passengers on 216 flights
+  tag: Aviation
+
+- date: 2027-02-07
+  text: Auckland public transport fares rise an average 5 percent; the $50 seven-day cap is unchanged
   tag: Policy
