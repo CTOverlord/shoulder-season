@@ -953,9 +953,9 @@
   text: Commerce Commission and AI Forum free webinar on the Commission's AI guidance for businesses, 12pm
   tag: Policy
 
-- date: 2026-12-24
-  display: By Christmas
-  text: SH35 Hikuwai Bridge works due to finish and the Bailey bridge removed; one-way traffic in the meantime
+- date: 2027-01-04
+  display: January 2027
+  text: SH35 Hikuwai Bridge landscaping and fencing; the bridge is open to two lanes, temporary speed limits at times
   tag: Policy
 
 - date: 2026-11-21
@@ -1164,3 +1164,15 @@
 - date: 2026-12-31
   text: US deadline for Visa Waiver Program countries, including New Zealand, to join the Enhanced Border Security Partnership
   tag: Policy
+
+- date: 2026-12-12
+  text: Lake Wakatipu and Lake Wānaka expected to peak in the morning, below the Steamer Wharf and Ardmore Street flood thresholds
+  tag: Conservation
+
+- date: 2026-12-13
+  text: Geminid meteor shower peaks overnight, about 150 meteors an hour in dark skies
+  tag: Events
+
+- date: 2026-12-24
+  text: Supermoon on Christmas Eve
+  tag: Events
