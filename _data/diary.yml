@@ -933,7 +933,7 @@
   tag: Aviation
 
 - date: 2026-12-14
-  text: DOC paid parking starts at seven more sites (Kura Tāwhiti/Castle Hill, Devils Punchbowl, Tasman Glacier, Kepler control gates, Routeburn Divide, Blue Pools, Goat Island); Deepwater Basin prices to be announced. Permits and exemptions online
+  text: DOC paid parking starts at eight more sites (Kura Tāwhiti/Castle Hill, Devils Punchbowl, Tasman Glacier, Kepler control gates, Routeburn Divide, Blue Pools, Goat Island, and Deepwater Basin at $3.50 a half hour, $35 a day). Permits and exemptions online
   tag: Conservation
 
 - date: 2026-12-31
@@ -1176,3 +1176,11 @@
 - date: 2026-12-24
   text: Supermoon on Christmas Eve
   tag: Events
+
+- date: 2027-01-22
+  text: Stats NZ international travel figures for November 2026
+  tag: Results
+
+- date: 2027-02-02
+  text: Jetstar starts charging for overhead locker space on domestic flights, from $23
+  tag: Aviation
