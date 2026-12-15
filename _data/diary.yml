@@ -1192,3 +1192,13 @@
 - date: 2027-02-15
   text: New Tauranga Eastern Link toll between Domain Road and Wairākei begins, $1.10 light and $2.80 heavy vehicles
   tag: Policy
+
+- date: 2026-12-19
+  display: 19 December, 6am
+  text: Temporary fire ban for Upper Waitaki, Lakes and Central Otago ends
+  tag: Policy
+
+- date: 2027-01-01
+  display: Early 2027
+  text: Whoosh full-scale test facility at Christchurch Airport opens to the public for controlled periods
+  tag: Events
