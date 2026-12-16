@@ -1202,3 +1202,16 @@
   display: Early 2027
   text: Whoosh full-scale test facility at Christchurch Airport opens to the public for controlled periods
   tag: Events
+
+- date: 2026-12-17
+  display: 17 December, 10.45am
+  text: Stats NZ GDP for the September quarter
+  tag: Results
+
+- date: 2026-12-19
+  text: More than 21,000 international arrivals expected at Auckland Airport, one of the busiest days of the season
+  tag: Aviation
+
+- date: 2027-01-04
+  text: Busiest day of the summer for international travel at Auckland Airport, almost 21,000 departures
+  tag: Aviation
