@@ -1223,3 +1223,15 @@
 - date: 2027-03-15
   text: Originair starts Wānaka to Christchurch flights, daily except Saturdays
   tag: Aviation
+
+- date: 2026-12-28
+  text: Boxing Day public holiday observed (Boxing Day falls on a Saturday)
+  tag: Policy
+
+- date: 2027-01-04
+  text: Day after New Year's Day public holiday observed (2 January falls on a Saturday)
+  tag: Policy
+
+- date: 2027-04-03
+  text: Homegrown festival, 20th edition, Claudelands Oval, Hamilton
+  tag: Events
