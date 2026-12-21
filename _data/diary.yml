@@ -1235,3 +1235,12 @@
 - date: 2027-04-03
   text: Homegrown festival, 20th edition, Claudelands Oval, Hamilton
   tag: Events
+
+- date: 2027-01-11
+  text: Fireworks ban ends on the Port Hills, Banks Peninsula and coastal Canterbury (subject to fire conditions)
+  tag: Policy
+
+- date: 2027-03-01
+  display: March 2027
+  text: Picton transition ferry berth due for completion, Cook Strait ferry project
+  tag: Policy
