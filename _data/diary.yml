@@ -1244,3 +1244,16 @@
   display: March 2027
   text: Picton transition ferry berth due for completion, Cook Strait ferry project
   tag: Policy
+
+- date: 2026-12-23
+  display: 23 December, noon
+  text: Prohibited fire season starts in Upper Waitaki, Central Otago and Naseby; fireworks banned there and in Queenstown Lakes
+  tag: Policy
+
+- date: 2026-12-24
+  text: Heat alerts expected for Christchurch (36°C forecast, level with the December record), Blenheim and Ashburton
+  tag: Policy
+
+- date: 2027-03-29
+  text: Last day of the summer kaitiaki and parking enforcement at Te Waihou Blue Spring, Putāruru
+  tag: Conservation
