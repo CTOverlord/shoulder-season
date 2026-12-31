@@ -1302,3 +1302,12 @@
 - date: 2027-01-10
   text: Auckland rail stations between Pukekohe and Puhinui reopen after works on a new station and power substation
   tag: Policy
+
+- date: 2027-01-08
+  text: Christchurch's state of local emergency for the West Melton fire due to expire at 5.40am unless extended again
+  tag: Policy
+
+- date: 2027-04-01
+  display: April 2027
+  text: The Grand Large Yachting World Odyssey fleet leaves Whangārei after a five-month stopover, bound for New Caledonia, Vanuatu and Australia
+  tag: Events
